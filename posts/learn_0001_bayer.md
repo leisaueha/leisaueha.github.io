@@ -1,12 +1,12 @@
 ---
-title: "Learn Process #1: Raw to JPG"
+title: "Learn Processing #1: Raw to JPG"
 date: 2026-12-17
 description: Learning about basic raw -> jpg
 tags:
     - postprocessing
     - photography
 ---
-# Raw to JPG
+# Learn Processing #1: Raw to JPG
 Of course this post is way oversimplified and just my noob understanding, might be incorrect. Code and pics [here](https://github.com/leisaueha/stuff/tree/main/lesson_0001_bayer).
 
 ---
